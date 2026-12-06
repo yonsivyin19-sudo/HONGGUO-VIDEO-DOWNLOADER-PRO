@@ -1,41 +1,8 @@
 <!doctype html>
-<html lang="km">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#101d32">
-  <title>HONGGUO VIDEO DOWNLOADER PRO</title>
-  <link rel="stylesheet" href="/style.css">
-</head>
-<body>
-  <main class="app">
-    <header class="brand">
-      <div class="logo">▶</div>
-      <p class="eyebrow">HONGGUO</p>
-      <h1>VIDEO DOWNLOADER <span>PRO</span></h1>
-      <p class="sub">វីដេអូរបស់អ្នក • បណ្ណាល័យរបស់អ្នក</p>
-    </header>
-
-    <section class="panel">
-      <label for="videoUrl">តំណភ្ជាប់វីដេអូ Hongguo</label>
-      <input id="videoUrl" type="url" placeholder="បិទភ្ជាប់ Link នៅទីនេះ..." autocomplete="url">
-      <button id="checkBtn">ពិនិត្យវីដេអូ</button>
-      <p class="hint">ប្រើតែតំណភ្ជាប់ដែលអ្នកមានសិទ្ធិចូលប្រើ និងរក្សាទុក។</p>
-    </section>
-
-    <section id="result" class="panel result" hidden aria-live="polite">
-      <h2>ព័ត៌មានវីដេអូ</h2>
-      <p id="status">កំពុងរង់ចាំ...</p>
-      <div id="details"></div>
-      <button id="downloadBtn" class="secondary" hidden>ទាញយកវីដេអូ</button>
-    </section>
-
-    <section class="panel">
-      <h2>ប្រវត្តិ</h2>
-      <ul id="history"><li class="muted">មិនទាន់មានប្រវត្តិទេ។</li></ul>
-    </section>
-    <footer>HONGGUO VIDEO DOWNLOADER PRO · V1.0</footer>
-  </main>
-  <script src="/app.js"></script>
-</body>
-</html>
+<html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101d32"><title>HONGGUO VIDEO DOWNLOADER PRO</title><link rel="stylesheet" href="/style.css"></head>
+<body><main class="app">
+<header class="brand"><div class="logo">▶</div><p class="eyebrow">HONGGUO</p><h1>VIDEO DOWNLOADER <span>PRO</span></h1><p class="sub">វីដេអូរបស់អ្នក • បណ្ណាល័យរបស់អ្នក</p></header>
+<section class="panel"><h2>ពិនិត្យ Link Hongguo</h2><label for="videoUrl">តំណភ្ជាប់វីដេអូ</label><input id="videoUrl" type="url" placeholder="បិទភ្ជាប់ Link នៅទីនេះ..." autocomplete="url"><button id="checkBtn">ពិនិត្យ Link</button><p class="hint">ការទាញយកពី Hongguo ត្រូវការចំណុចប្រទាក់ដែលម្ចាស់សេវាអនុញ្ញាត។</p><div id="apiStatus" class="notice" hidden aria-live="polite"></div></section>
+<section class="panel"><h2>បញ្ចូលវីដេអូពីទូរស័ព្ទ</h2><p class="hint">ជ្រើសរើស MP4 ឬវីដេអូដែលអ្នកមានសិទ្ធិប្រើ។ ឯកសារនឹងបើកក្នុង Browser មិនត្រូវបានផ្ញើទៅ Server ទេ។</p><label class="file-picker" for="videoFile">＋ ជ្រើសរើសវីដេអូ</label><input id="videoFile" type="file" accept="video/*" hidden><div id="localPreview" class="preview" hidden><video id="videoPlayer" controls playsinline></video><div class="file-info"><strong id="fileName"></strong><span id="fileSize" class="muted"></span></div><button id="saveBtn" class="secondary">រក្សាទុកឯកសារទៅទូរស័ព្ទ</button><button id="clearBtn" class="quiet">ដកចេញ</button></div></section>
+<section class="panel"><h2>បណ្ណាល័យវីដេអូ</h2><ul id="library"><li class="muted">មិនទាន់មានវីដេអូទេ។</li></ul><p class="hint">បញ្ជីនេះស្ថិតក្នុង Browser បច្ចុប្បន្ន។ បិទទំព័រ ឬ Refresh អាចត្រូវបញ្ចូលឯកសារឡើងវិញ។</p></section><footer>HONGGUO VIDEO DOWNLOADER PRO · V1.1</footer>
+</main><script src="/app.js"></script></body></html>
